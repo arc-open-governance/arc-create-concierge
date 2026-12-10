@@ -1,0 +1,25 @@
+{
+  "name": "@arc-open-governance/create-concierge",
+  "version": "0.1.0",
+  "description": "Generate an arc-relational-web/1 Relational Concierge manifest, 1-line SDK embed, and A2A agent registration for any website.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "bin": {
+    "create-concierge": "./bin/create-concierge.mjs"
+  },
+  "exports": {
+    ".": "./lib/scanner.mjs"
+  },
+  "keywords": [
+    "arc",
+    "relational-concierge",
+    "relational-web",
+    "website-sdk",
+    "a2a",
+    "disclosure-boundary"
+  ],
+  "homepage": "https://recursive-settlement.com/assets/relational-concierge"
+}
